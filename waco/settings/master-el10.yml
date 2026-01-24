@@ -28,9 +28,9 @@ waco_packages:
   - dkms
   - filezilla
   - gcc
-  - gimp
-  - gimp-devel
-  - gimp-devel-tools
+  # - gimp
+  # - gimp-devel
+  # - gimp-devel-tools
   - gimp-libs
   - git-all
   - gnome-extensions-app
@@ -87,9 +87,9 @@ waco_packages:
   - unzip
   - vim-enhanced
   - vim-X11
-  - xsane
-  - xsane-common
-  - xsane-gimp
+  # - xsane
+  # - xsane-common
+  # - xsane-gimp
   - zip
 waco_users:
   - nick
