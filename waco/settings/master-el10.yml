@@ -3,7 +3,7 @@
 # Copyright Nicola Musatti 2020 - 2025.
 
 # System wide configurable settings - EL 10
-
+ 
 waco_flatpak_apps:
   - com.dropbox.Client
   - com.spotify.Client
@@ -14,7 +14,7 @@ waco_flatpak_apps:
   - org.musicbrainz.Picard
   - org.videolan.VLC
 waco_has_docker: true
-waco_has_grsync: true
+waco_has_grsync: false
 waco_has_packer: false
 waco_has_python: true
 waco_has_vagrant: false
@@ -31,15 +31,15 @@ waco_packages:
   # - gimp
   # - gimp-devel
   # - gimp-devel-tools
-  - gimp-libs
+  # - gimp-libs
   - git-all
   - gnome-extensions-app
   - gnome-shell-extension-dash-to-dock
-  - # gnome-shell-extension-top-icons
+  # - gnome-shell-extension-top-icons
   - gnome-shell-extension-user-theme
   - gnome-shell-extension-workspace-indicator
   - gnome-tweaks
-  - gparted
+  # - gparted 
   - gzip
   - htop
   - ImageMagick
@@ -53,13 +53,13 @@ waco_packages:
   # - java-11-openjdk-javadoc
   - kernel-devel
   - kernel-headers
-  - libreoffice-base
-  - libreoffice-calc
-  - libreoffice-draw
-  - libreoffice-impress
-  - libreoffice-math
-  - libreoffice-pdfimport
-  - libreoffice-writer
+  # - libreoffice-base
+  # - libreoffice-calc
+  # - libreoffice-draw
+  # - libreoffice-impress
+  # - libreoffice-math
+  # - libreoffice-pdfimport
+  # - libreoffice-writer
   - mediainfo
   - mediainfo-gui
   - mediainfo-qt
@@ -83,7 +83,7 @@ waco_packages:
   - sane-backends-libs
   - sane-frontends
   - thunderbird
-  - transmission
+  # - transmission
   - unzip
   - vim-enhanced
   - vim-X11
@@ -106,3 +106,4 @@ wapy_source_versions:
 wapy_has_ansible: true
 wapy_has_mercurial: false
 wapy_has_sphinx: true
+
